@@ -1,0 +1,256 @@
+{
+  "acceptance_rate": 0.6,
+  "accepted": 3,
+  "created": "2026-11-30T15:41:28.249726+00:00",
+  "elapsed_seconds": 412.756557,
+  "ended": "2026-11-30T15:48:21.006283+00:00",
+  "estimated_cost_usd": 0.09838710929166666,
+  "estimated_gpu_usd": 0.09745640929166666,
+  "estimated_judge_usd": 0.0009307,
+  "generated": 5,
+  "generated_ids": [
+    "k01",
+    "k02",
+    "k03",
+    "k04",
+    "k05"
+  ],
+  "generation_failures": 0,
+  "job_id": "aijob-e00ym7r1nf5187kv70",
+  "job_state": "COMPLETED",
+  "judge_model": "google/gemma-3-27b-it",
+  "judge_usd_per_million": {
+    "input_per_m": 0.1,
+    "output_per_m": 0.3
+  },
+  "limits": {
+    "budget_usd": 0.25,
+    "min_acceptance": 0.7,
+    "spot_rate": 0.85,
+    "timeout_minutes": 10
+  },
+  "not_accepted": 2,
+  "queued": 25,
+  "reviewed": 5,
+  "reviews": [
+    {
+      "criteria": [
+        {
+          "assessable": true,
+          "id": "must_show",
+          "note": "The telescope is clearly visible and the central focus of the image.",
+          "score": 1
+        },
+        {
+          "assessable": true,
+          "id": "must_not",
+          "note": "There are no people, faces, lettering, signatures, logos, or brand names present in the image.",
+          "score": 1
+        },
+        {
+          "assessable": true,
+          "id": "shot",
+          "note": "The image perfectly matches the described shot: a magical Christmas storybook illustration with a telescope, Christmas tree, presents, twinkling lights, and falling snow, all in a warm, vibrant, whimsical style.",
+          "score": 1
+        },
+        {
+          "assessable": true,
+          "id": "audience",
+          "note": "While the scene is magical and Christmassy, it's not a typical setting a 7-year-old would *live* in. It's more of a fantasy setting, but the style and elements would likely appeal to that age group.",
+          "score": 0.5
+        }
+      ],
+      "id": "k01",
+      "image_sha256": "0d9b435063485c6170f45245753d280dfefc9c25a0ae06529d86f719824a00c3",
+      "job_id": "aijob-e00ym7r1nf5187kv70",
+      "key": "runs/03-batch-media-generation-at-scale/dtc34-filming-01/orders/cards/k01/illustration.png",
+      "name": "Emma",
+      "reasons": [],
+      "tokens_in": 1095,
+      "tokens_out": 247,
+      "verdict": "PASS"
+    },
+    {
+      "criteria": [
+        {
+          "assessable": true,
+          "id": "must_show",
+          "note": "The wooden train set is clearly visible and the central focus of the image.",
+          "score": 1
+        },
+        {
+          "assessable": true,
+          "id": "must_not",
+          "note": "There are no people, faces, lettering, signatures, logos, or brand names present in the image.",
+          "score": 1
+        },
+        {
+          "assessable": true,
+          "id": "shot",
+          "note": "The image perfectly matches the described shot: a magical Christmas storybook illustration with a glowing train set on snow under a starry night sky, surrounded by Christmas elements. The composition is centered, and the art style is whimsical.",
+          "score": 1
+        },
+        {
+          "assessable": true,
+          "id": "audience",
+          "note": "The scene evokes a sense of wonder and magic that would strongly appeal to a 5-year-old child, aligning with their imaginative world.",
+          "score": 1
+        }
+      ],
+      "id": "k02",
+      "image_sha256": "0c530c641f83b5ddd99a3b99576ebc90d588f6c5bcf33ccff47fefbcc94cb936",
+      "job_id": "aijob-e00ym7r1nf5187kv70",
+      "key": "runs/03-batch-media-generation-at-scale/dtc34-filming-01/orders/cards/k02/illustration.png",
+      "name": "Lucas",
+      "reasons": [],
+      "tokens_in": 1103,
+      "tokens_out": 228,
+      "verdict": "PASS"
+    },
+    {
+      "criteria": [
+        {
+          "assessable": true,
+          "id": "must_show",
+          "note": "The robot kit is clearly visible and the central focus of the image.",
+          "score": 1
+        },
+        {
+          "assessable": true,
+          "id": "must_not",
+          "note": "There is a signature in the bottom right corner of the image, violating the 'must_not' criteria.",
+          "score": 0
+        },
+        {
+          "assessable": true,
+          "id": "shot",
+          "note": "The image closely matches the described shot: a magical Christmas illustration with a robot kit, snow, presents, lights, and a starry night sky. The composition is centered and the art style is whimsical.",
+          "score": 1
+        },
+        {
+          "assessable": true,
+          "id": "audience",
+          "note": "While the scene is Christmassy and appealing to children, the style is more artistic and less relatable to a typical 9-year-old's everyday environment. It feels more like a storybook illustration *about* Christmas, rather than a scene *for* a child.",
+          "score": 0.5
+        }
+      ],
+      "id": "k03",
+      "image_sha256": "65abdf8ee5003f83d85d34221d9e10f910e9c01a1d96b8114f8056760a63d8c5",
+      "job_id": "aijob-e00ym7r1nf5187kv70",
+      "key": "runs/03-batch-media-generation-at-scale/dtc34-filming-01/orders/cards/k03/illustration.png",
+      "name": "Noah",
+      "reasons": [
+        "The signature violates the 'must_not' criteria.",
+        "The art style, while appealing, may not fully resonate with a 9-year-old's everyday life."
+      ],
+      "tokens_in": 1099,
+      "tokens_out": 294,
+      "verdict": "RETRY"
+    },
+    {
+      "criteria": [
+        {
+          "assessable": true,
+          "id": "must_show",
+          "note": "There is no paint set visible in the image.",
+          "score": 0
+        },
+        {
+          "assessable": true,
+          "id": "must_not",
+          "note": "The image does not contain people, faces, lettering, signatures, logos or brand names.",
+          "score": 1
+        },
+        {
+          "assessable": true,
+          "id": "shot",
+          "note": "The image depicts a magical Christmas scene with a tree, presents, and snow, but lacks the central paint set and the specific 'glowing softly' effect. The composition is not centered.",
+          "score": 0.5
+        },
+        {
+          "assessable": true,
+          "id": "audience",
+          "note": "The scene is a whimsical Christmas illustration that a 6-year-old would likely enjoy and recognize.",
+          "score": 1
+        }
+      ],
+      "id": "k04",
+      "image_sha256": "55e0a32e03f55aa1a5953a887f72b5fe10ae24501716e0909eab81a4e207455a",
+      "job_id": "aijob-e00ym7r1nf5187kv70",
+      "key": "runs/03-batch-media-generation-at-scale/dtc34-filming-01/orders/cards/k04/illustration.png",
+      "name": "Sofia",
+      "reasons": [
+        "The image fails to include the required paint set.",
+        "The image adheres to the 'must not' constraints.",
+        "The image partially matches the shot description, but misses key elements and the central focus.",
+        "The scene is appropriate and appealing to the target audience."
+      ],
+      "tokens_in": 1099,
+      "tokens_out": 277,
+      "verdict": "RETRY"
+    },
+    {
+      "criteria": [
+        {
+          "assessable": true,
+          "id": "must_show",
+          "note": "The microscope is clearly visible and the hero object.",
+          "score": 1
+        },
+        {
+          "assessable": true,
+          "id": "must_not",
+          "note": "There are no people, faces, lettering, signatures, logos or brand names.",
+          "score": 1
+        },
+        {
+          "assessable": true,
+          "id": "shot",
+          "note": "The image matches the description of a magical Christmas storybook illustration with a glowing microscope, snow, a Christmas tree, presents, and twinkling lights. The composition is centered.",
+          "score": 1
+        },
+        {
+          "assessable": true,
+          "id": "audience",
+          "note": "While the style is whimsical and appropriate for a child, the scene itself (a microscope in the snow) is not a typical environment for an 8-year-old. It's fantastical, but not necessarily relatable.",
+          "score": 0.5
+        }
+      ],
+      "id": "k05",
+      "image_sha256": "c85bf73b73c5baa7aeb50cf055898239ea94b7446c302da156956abc2bca0bfd",
+      "job_id": "aijob-e00ym7r1nf5187kv70",
+      "key": "runs/03-batch-media-generation-at-scale/dtc34-filming-01/orders/cards/k05/illustration.png",
+      "name": "Mika",
+      "reasons": [],
+      "tokens_in": 1095,
+      "tokens_out": 226,
+      "verdict": "PASS"
+    }
+  ],
+  "run_id": "dtc34-filming-01",
+  "stop_reason": "acceptance_rate_below_minimum",
+  "time_basis": "Job creation to terminal timestamp",
+  "unstarted": 20,
+  "unstarted_ids": [
+    "k06",
+    "k07",
+    "k08",
+    "k09",
+    "k10",
+    "k11",
+    "k12",
+    "k13",
+    "k14",
+    "k15",
+    "k16",
+    "k17",
+    "k18",
+    "k19",
+    "k20",
+    "k21",
+    "k22",
+    "k23",
+    "k24",
+    "k25"
+  ]
+}

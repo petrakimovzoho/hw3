@@ -1,0 +1,261 @@
+Token Factory model access verified: google/gemma-3-27b-it (key from Module 2 code/.env)
+Nebius CLI profile: default-project-eu-north1
+Jobs project: project-e00yr4s7pr003fyajbssjf
+Bucket access verified: petr-media-gen-2026 (eu-north1)
+Storage profile: default
+Storage credential source: env
+Subnet: project default
+nebius ai job create --parent-id project-e00yr4s7pr003fyajbssjf --name hw3-factory-run1-grp-01 --image docker.io/mnrozhkov/santa-worker:v0.1.0 --container-command python --args '/app/batch_inference.py --kids /inputs/kids.csv --n 25 --step text --step illustration --out /data/runs/03-batch-media-generation-at-scale/hw3-factory-run1/grp-01 --region eu-north1 --platform gpu-h100-sxm --preset 1gpu-16vcpu-200gb --billing preemptible' --platform gpu-h100-sxm --preset 1gpu-16vcpu-200gb --preemptible --follows-spot-price --disk-size 100Gi --timeout 1h --restart-policy never --inject-file /home/petr/datatalks/media-generation-2026/hw3/code/runs/project-e00yr4s7pr003fyajbssjf/petr-media-gen-2026/hw3-factory-run1/grp-01.csv:/inputs/kids.csv --volume storagebucket-e008760527039257730165:/data:rw --async --format json
+[grp-01] Ждём 5 готовых PNG перед прерыванием...
+PROVISIONING · 0 pictures in the bucket
+STARTING · 0 pictures in the bucket
+IMAGE_PULLING · 0 pictures in the bucket
+RUNNING · 0 pictures in the bucket
+RUNNING · 5 pictures in the bucket
+nebius ai job cancel aijob-e00e3qmmqg0wa2zeaz --async
+grp-01  aijob-e00e3qmmqg0wa2zeaz  CANCELLING
+grp-01  aijob-e00e3qmmqg0wa2zeaz  CANCELLED
+[grp-01] Сохранено до прерывания (16): ['k01', 'k02', 'k03', 'k04', 'k05', 'k06', 'k07', 'k08', 'k09', 'k10', 'k11', 'k12', 'k13', 'k14', 'k15', 'k16']
+nebius ai job create --parent-id project-e00yr4s7pr003fyajbssjf --name hw3-factory-run1-grp-01-resume --image docker.io/mnrozhkov/santa-worker:v0.1.0 --container-command python --args '/app/batch_inference.py --kids /inputs/kids.csv --n 9 --step text --step illustration --out /data/runs/03-batch-media-generation-at-scale/hw3-factory-run1/grp-01-resume --region eu-north1 --platform gpu-h100-sxm --preset 1gpu-16vcpu-200gb --billing preemptible' --platform gpu-h100-sxm --preset 1gpu-16vcpu-200gb --preemptible --follows-spot-price --disk-size 100Gi --timeout 1h --restart-policy never --inject-file /home/petr/datatalks/media-generation-2026/hw3/code/runs/project-e00yr4s7pr003fyajbssjf/petr-media-gen-2026/hw3-factory-run1/grp-01-resume.csv:/inputs/kids.csv --volume storagebucket-e008760527039257730165:/data:rw --async --format json
+grp-01-resume  aijob-e00pqqn47bm5tdqhy3  PROVISIONING
+grp-01-resume  aijob-e00pqqn47bm5tdqhy3  STARTING
+grp-01-resume  aijob-e00pqqn47bm5tdqhy3  IMAGE_PULLING
+grp-01-resume  aijob-e00pqqn47bm5tdqhy3  RUNNING
+grp-01-resume  aijob-e00pqqn47bm5tdqhy3  COMPLETED
+[grp-01-resume] Перерисовано: 0
+nebius ai job create --parent-id project-e00yr4s7pr003fyajbssjf --name hw3-factory-run1-grp-02 --image docker.io/mnrozhkov/santa-worker:v0.1.0 --container-command python --args '/app/batch_inference.py --kids /inputs/kids.csv --n 25 --step text --step illustration --out /data/runs/03-batch-media-generation-at-scale/hw3-factory-run1/grp-02 --region eu-north1 --platform gpu-h100-sxm --preset 1gpu-16vcpu-200gb --billing preemptible' --platform gpu-h100-sxm --preset 1gpu-16vcpu-200gb --preemptible --follows-spot-price --disk-size 100Gi --timeout 1h --restart-policy never --inject-file /home/petr/datatalks/media-generation-2026/hw3/code/runs/project-e00yr4s7pr003fyajbssjf/petr-media-gen-2026/hw3-factory-run1/grp-02.csv:/inputs/kids.csv --volume storagebucket-e008760527039257730165:/data:rw --async --format json
+grp-02  aijob-e00yf49vvsbvpq0vfv  PROVISIONING
+grp-02  aijob-e00yf49vvsbvpq0vfv  STARTING
+grp-02  aijob-e00yf49vvsbvpq0vfv  IMAGE_PULLING
+grp-02  aijob-e00yf49vvsbvpq0vfv  RUNNING
+grp-02  aijob-e00yf49vvsbvpq0vfv  COMPLETED
+nebius ai job create --parent-id project-e00yr4s7pr003fyajbssjf --name hw3-factory-run1-grp-03 --image docker.io/mnrozhkov/santa-worker:v0.1.0 --container-command python --args '/app/batch_inference.py --kids /inputs/kids.csv --n 25 --step text --step illustration --out /data/runs/03-batch-media-generation-at-scale/hw3-factory-run1/grp-03 --region eu-north1 --platform gpu-h100-sxm --preset 1gpu-16vcpu-200gb --billing preemptible' --platform gpu-h100-sxm --preset 1gpu-16vcpu-200gb --preemptible --follows-spot-price --disk-size 100Gi --timeout 1h --restart-policy never --inject-file /home/petr/datatalks/media-generation-2026/hw3/code/runs/project-e00yr4s7pr003fyajbssjf/petr-media-gen-2026/hw3-factory-run1/grp-03.csv:/inputs/kids.csv --volume storagebucket-e008760527039257730165:/data:rw --async --format json
+grp-03  aijob-e00kqck2ts19gk01wc  PROVISIONING
+grp-03  aijob-e00kqck2ts19gk01wc  STARTING
+grp-03  aijob-e00kqck2ts19gk01wc  IMAGE_PULLING
+grp-03  aijob-e00kqck2ts19gk01wc  RUNNING
+grp-03  aijob-e00kqck2ts19gk01wc  COMPLETED
+nebius ai job create --parent-id project-e00yr4s7pr003fyajbssjf --name hw3-factory-run1-grp-04 --image docker.io/mnrozhkov/santa-worker:v0.1.0 --container-command python --args '/app/batch_inference.py --kids /inputs/kids.csv --n 25 --step text --step illustration --out /data/runs/03-batch-media-generation-at-scale/hw3-factory-run1/grp-04 --region eu-north1 --platform gpu-h100-sxm --preset 1gpu-16vcpu-200gb --billing preemptible' --platform gpu-h100-sxm --preset 1gpu-16vcpu-200gb --preemptible --follows-spot-price --disk-size 100Gi --timeout 1h --restart-policy never --inject-file /home/petr/datatalks/media-generation-2026/hw3/code/runs/project-e00yr4s7pr003fyajbssjf/petr-media-gen-2026/hw3-factory-run1/grp-04.csv:/inputs/kids.csv --volume storagebucket-e008760527039257730165:/data:rw --async --format json
+grp-04  aijob-e00ah6c43yp0ndsh77  PROVISIONING
+grp-04  aijob-e00ah6c43yp0ndsh77  STARTING
+grp-04  aijob-e00ah6c43yp0ndsh77  IMAGE_PULLING
+grp-04  aijob-e00ah6c43yp0ndsh77  RUNNING
+grp-04  aijob-e00ah6c43yp0ndsh77  COMPLETED
+nebius ai job create --parent-id project-e00yr4s7pr003fyajbssjf --name hw3-factory-run1-grp-05 --image docker.io/mnrozhkov/santa-worker:v0.1.0 --container-command python --args '/app/batch_inference.py --kids /inputs/kids.csv --n 25 --step text --step illustration --out /data/runs/03-batch-media-generation-at-scale/hw3-factory-run1/grp-05 --region eu-north1 --platform gpu-h100-sxm --preset 1gpu-16vcpu-200gb --billing preemptible' --platform gpu-h100-sxm --preset 1gpu-16vcpu-200gb --preemptible --follows-spot-price --disk-size 100Gi --timeout 1h --restart-policy never --inject-file /home/petr/datatalks/media-generation-2026/hw3/code/runs/project-e00yr4s7pr003fyajbssjf/petr-media-gen-2026/hw3-factory-run1/grp-05.csv:/inputs/kids.csv --volume storagebucket-e008760527039257730165:/data:rw --async --format json
+grp-05  aijob-e00znj5h5x2xdztntj  PROVISIONING
+grp-05  aijob-e00znj5h5x2xdztntj  STARTING
+grp-05  aijob-e00znj5h5x2xdztntj  IMAGE_PULLING
+grp-05  aijob-e00znj5h5x2xdztntj  RUNNING
+grp-05  aijob-e00znj5h5x2xdztntj  COMPLETED
+nebius ai job create --parent-id project-e00yr4s7pr003fyajbssjf --name hw3-factory-run1-grp-06 --image docker.io/mnrozhkov/santa-worker:v0.1.0 --container-command python --args '/app/batch_inference.py --kids /inputs/kids.csv --n 25 --step text --step illustration --out /data/runs/03-batch-media-generation-at-scale/hw3-factory-run1/grp-06 --region eu-north1 --platform gpu-h100-sxm --preset 1gpu-16vcpu-200gb --billing preemptible' --platform gpu-h100-sxm --preset 1gpu-16vcpu-200gb --preemptible --follows-spot-price --disk-size 100Gi --timeout 1h --restart-policy never --inject-file /home/petr/datatalks/media-generation-2026/hw3/code/runs/project-e00yr4s7pr003fyajbssjf/petr-media-gen-2026/hw3-factory-run1/grp-06.csv:/inputs/kids.csv --volume storagebucket-e008760527039257730165:/data:rw --async --format json
+grp-06  aijob-e00c8afbvfy3mtaa65  PROVISIONING
+grp-06  aijob-e00c8afbvfy3mtaa65  STARTING
+grp-06  aijob-e00c8afbvfy3mtaa65  IMAGE_PULLING
+grp-06  aijob-e00c8afbvfy3mtaa65  RUNNING
+grp-06  aijob-e00c8afbvfy3mtaa65  COMPLETED
+nebius ai job create --parent-id project-e00yr4s7pr003fyajbssjf --name hw3-factory-run1-grp-07 --image docker.io/mnrozhkov/santa-worker:v0.1.0 --container-command python --args '/app/batch_inference.py --kids /inputs/kids.csv --n 25 --step text --step illustration --out /data/runs/03-batch-media-generation-at-scale/hw3-factory-run1/grp-07 --region eu-north1 --platform gpu-h100-sxm --preset 1gpu-16vcpu-200gb --billing preemptible' --platform gpu-h100-sxm --preset 1gpu-16vcpu-200gb --preemptible --follows-spot-price --disk-size 100Gi --timeout 1h --restart-policy never --inject-file /home/petr/datatalks/media-generation-2026/hw3/code/runs/project-e00yr4s7pr003fyajbssjf/petr-media-gen-2026/hw3-factory-run1/grp-07.csv:/inputs/kids.csv --volume storagebucket-e008760527039257730165:/data:rw --async --format json
+grp-07  aijob-e00t9y8bmjjj0z6a4q  PROVISIONING
+grp-07  aijob-e00t9y8bmjjj0z6a4q  STARTING
+grp-07  aijob-e00t9y8bmjjj0z6a4q  IMAGE_PULLING
+grp-07  aijob-e00t9y8bmjjj0z6a4q  RUNNING
+grp-07  aijob-e00t9y8bmjjj0z6a4q  COMPLETED
+nebius ai job create --parent-id project-e00yr4s7pr003fyajbssjf --name hw3-factory-run1-grp-08 --image docker.io/mnrozhkov/santa-worker:v0.1.0 --container-command python --args '/app/batch_inference.py --kids /inputs/kids.csv --n 25 --step text --step illustration --out /data/runs/03-batch-media-generation-at-scale/hw3-factory-run1/grp-08 --region eu-north1 --platform gpu-h100-sxm --preset 1gpu-16vcpu-200gb --billing preemptible' --platform gpu-h100-sxm --preset 1gpu-16vcpu-200gb --preemptible --follows-spot-price --disk-size 100Gi --timeout 1h --restart-policy never --inject-file /home/petr/datatalks/media-generation-2026/hw3/code/runs/project-e00yr4s7pr003fyajbssjf/petr-media-gen-2026/hw3-factory-run1/grp-08.csv:/inputs/kids.csv --volume storagebucket-e008760527039257730165:/data:rw --async --format json
+grp-08  aijob-e00kc69jzf00xdjw7w  PROVISIONING
+grp-08  aijob-e00kc69jzf00xdjw7w  STARTING
+grp-08  aijob-e00kc69jzf00xdjw7w  IMAGE_PULLING
+grp-08  aijob-e00kc69jzf00xdjw7w  RUNNING
+grp-08  aijob-e00kc69jzf00xdjw7w  COMPLETED
+Запускаем проверку 200 иллюстраций судьёй...
+Traceback (most recent call last):
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_ai/models/openai.py", line 218, in _map_api_errors
+    yield
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_ai/models/openai.py", line 1130, in _completions_create
+    return await self.client.chat.completions.create(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<32 lines>...
+    )
+    ^
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/openai/resources/chat/completions/completions.py", line 2907, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+    ...<55 lines>...
+    )
+    ^
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/openai/_base_client.py", line 1992, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/openai/_base_client.py", line 1777, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.BadRequestError: Error code: 400 - {'error': {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}, 'detail': 'Invalid request. Please check the parameters and try again. Details: Conversation roles must alternate user/assistant/user/assistant/...'}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/petr/datatalks/media-generation-2026/hw3/code/run_hw3.py", line 165, in <module>
+    asyncio.run(main())
+    ~~~~~~~~~~~^^^^^^^^
+  File "/home/petr/.local/share/uv/python/cpython-3.13.13-linux-x86_64-gnu/lib/python3.13/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/home/petr/.local/share/uv/python/cpython-3.13.13-linux-x86_64-gnu/lib/python3.13/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/home/petr/.local/share/uv/python/cpython-3.13.13-linux-x86_64-gnu/lib/python3.13/asyncio/base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/home/petr/datatalks/media-generation-2026/hw3/code/run_hw3.py", line 102, in main
+    rev = await review_picture(batch, label, jid, order, judge, brief=None)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/petr/datatalks/media-generation-2026/hw3/code/batch_costs.py", line 219, in review_picture
+    verdict = await review_once(judge, brief, data, trace)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/petr/datatalks/media-generation-2026/hw3/code/module2.py", line 96, in review_once
+    run = await judge.run(
+          ^^^^^^^^^^^^^^^^
+        [brief, BinaryContent(data=data, media_type="image/png")], usage=usage
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_ai/agent/abstract.py", line 660, in run
+    node = await agent_run.next(node)  # pyright: ignore[reportArgumentType]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_ai/run.py", line 470, in next
+    return await self._run_node_with_hooks(node, self._stream_and_advance)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_ai/run.py", line 392, in _run_node_with_hooks
+    return await self._wrap_and_advance(run_context, node, step_fn)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_ai/run.py", line 343, in _wrap_and_advance
+    result = await cap.on_node_run_error(run_context, node=node, error=e)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_ai/capabilities/combined.py", line 391, in on_node_run_error
+    raise error
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_ai/capabilities/combined.py", line 388, in on_node_run_error
+    return await capability.on_node_run_error(cap_ctx, node=node, error=error)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_ai/capabilities/abstract.py", line 652, in on_node_run_error
+    raise error
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_ai/capabilities/combined.py", line 388, in on_node_run_error
+    return await capability.on_node_run_error(cap_ctx, node=node, error=error)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_ai/capabilities/abstract.py", line 652, in on_node_run_error
+    raise error
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_ai/run.py", line 341, in _wrap_and_advance
+    result = await cap.wrap_node_run(run_context, node=node, handler=step_fn)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_ai/capabilities/combined.py", line 374, in wrap_node_run
+    return await chain(node)
+           ^^^^^^^^^^^^^^^^^
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_ai/capabilities/combined.py", line 809, in wrapped
+    return await cap.wrap_node_run(_ctx_for_cap(cap, ctx), node=node, handler=inner)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_ai/capabilities/abstract.py", line 631, in wrap_node_run
+    return await handler(node)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_ai/capabilities/combined.py", line 809, in wrapped
+    return await cap.wrap_node_run(_ctx_for_cap(cap, ctx), node=node, handler=inner)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_ai/capabilities/abstract.py", line 631, in wrap_node_run
+    return await handler(node)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_ai/run.py", line 484, in _stream_and_advance
+    return await self._advance_graph(node)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_ai/run.py", line 318, in _advance_graph
+    task = await self._graph_run.next(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_graph/graph_builder.py", line 584, in next
+    return await anext(self)
+           ^^^^^^^^^^^^^^^^^
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_graph/graph_builder.py", line 561, in __anext__
+    raise self._next.error
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_graph/graph_builder.py", line 860, in _run_tracked_task
+    result = await self._run_task(t_)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_graph/graph_builder.py", line 911, in _run_task
+    output = await node.call(step_context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_graph/step.py", line 253, in _call_node
+    return await node.run(GraphRunContext(state=ctx.state, deps=ctx.deps))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_ai/_agent_graph.py", line 1138, in run
+    return await self._make_request(ctx)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_ai/_agent_graph.py", line 1436, in _make_request
+    model_response = await ctx.deps.root_capability.on_model_request_error(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        run_context, request_context=request_context, error=e
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_ai/capabilities/combined.py", line 466, in on_model_request_error
+    raise error
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_ai/capabilities/combined.py", line 463, in on_model_request_error
+    return await capability.on_model_request_error(cap_ctx, request_context=request_context, error=error)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_ai/capabilities/abstract.py", line 745, in on_model_request_error
+    raise error
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_ai/capabilities/combined.py", line 463, in on_model_request_error
+    return await capability.on_model_request_error(cap_ctx, request_context=request_context, error=error)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_ai/capabilities/abstract.py", line 745, in on_model_request_error
+    raise error
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_ai/_agent_graph.py", line 1426, in _make_request
+    model_response = await ctx.deps.root_capability.wrap_model_request(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_ai/capabilities/combined.py", line 449, in wrap_model_request
+    return await chain(request_context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_ai/capabilities/combined.py", line 771, in wrapped
+    return await cap.wrap_model_request(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_ai/capabilities/abstract.py", line 722, in wrap_model_request
+    return await handler(request_context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_ai/capabilities/combined.py", line 771, in wrapped
+    return await cap.wrap_model_request(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_ai/capabilities/abstract.py", line 722, in wrap_model_request
+    return await handler(request_context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_ai/_agent_graph.py", line 1411, in model_handler
+    response = await model_request(
+               ^^^^^^^^^^^^^^^^^^^^
+        req_ctx.model, request_context=req_ctx, run_context=run_context, on_progress=on_progress
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_ai/_agent_graph.py", line 999, in model_request
+    new_response = await model.request(
+                   ^^^^^^^^^^^^^^^^^^^^
+        messages, request_context.model_settings, request_context.model_request_parameters
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_ai/models/openai.py", line 1028, in request
+    response = await self._completions_create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        messages, False, cast(OpenAIChatModelSettings, model_settings or {}), model_request_parameters
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_ai/models/openai.py", line 1119, in _completions_create
+    with _map_api_errors(self.model_name):
+         ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/petr/.local/share/uv/python/cpython-3.13.13-linux-x86_64-gnu/lib/python3.13/contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "/home/petr/datatalks/media-generation-2026/hw3/.venv/lib/python3.13/site-packages/pydantic_ai/models/openai.py", line 221, in _map_api_errors
+    raise ModelHTTPError(
+        status_code=status_code, model_name=model_name, body=e.body, headers=dict(e.response.headers)
+    ) from e
+pydantic_ai.exceptions.ModelHTTPError: status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
