@@ -17,6 +17,11 @@ dependencies = [
     "diffusers>=0.39.0",
     "python-dotenv>=1.2.4",
     "pydantic-ai>=2.31.1",
+    "pandas>=3.1.2",
+    "ipykernel>=7.4.0",
+    "jupyterlab>=4.6.6",
+    "notebook>=7.6.5",
+    "httpx>=0.29.0",
 ]
 
 [project.optional-dependencies]
